@@ -1,6 +1,6 @@
 {
-  "latest_version": "1.0.13",
-  "apk_url": "https://github.com/zyeemzia/bdmiloffice-distr/releases/download/v1.0.13/bdmo.apk",
-  "release_notes": "BD MIL OFFICE 1.0.13\n\n• New light splash screen; splash now shows on every start\n• Landscape: telemetry panel no longer covers content\n• In-app updates: a notification when a new version is out, then download and install inside the app; the download is checked before it installs\n• App icon follows the light / dark theme\n• Portrait and landscape layouts checked on every screen\n• Tactical Suite: new BD MIL WX icon\n• Faster, smoother, bug fixes",
-  "sha256": "23d4057a5a66706f1b59450547b76908d888a74df3b1ccda9f9fdee3abdcab4a"
+  "latest_version": "1.0.14",
+  "apk_url": "https://github.com/zyeemzia/bdmiloffice-distr/releases/download/v1.0.14/bdmo.apk",
+  "release_notes": "BD MIL OFFICE 1.0.14\n\n• New light splash screen; splash now shows on every start\n• Landscape: telemetry panel no longer covers content\n• In-app updates: a notification when a new version is out, then download and install inside the app; the download is checked before it installs\n• App icon follows the light / dark theme\n• Portrait and landscape layouts checked on every screen\n• Tactical Suite: new BD MIL WX icon\n• Faster, smoother, bug fixes",
+  "sha256": "6ce2824b0fb1944a5dbfc031537a8b21da8d075a9560bd668aceaf494c43ff20"
 }
